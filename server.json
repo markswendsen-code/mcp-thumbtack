@@ -1,0 +1,14 @@
+{
+  "mcpName": "io.github.markswendsen-code/mcp-thumbtack",
+  "version": "1.0.0",
+  "description": "MCP connector for Thumbtack home services marketplace",
+  "author": "Strider Labs <hello@striderlabs.ai>",
+  "tools": [
+    "thumbtack_search_services",
+    "thumbtack_get_provider",
+    "thumbtack_request_quote",
+    "thumbtack_view_quotes",
+    "thumbtack_hire_provider",
+    "thumbtack_get_projects"
+  ]
+}
